@@ -2,7 +2,7 @@
 
 ## Users
 A user that is not logged in can log in, or sign up. A logged in user may log out.
-* POST /api/sesssion
+* POST /api/session
 * POST /api/users
 * DELETE /api/session
 
