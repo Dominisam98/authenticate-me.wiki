@@ -11,3 +11,6 @@ Welcome to the authenticate-me wiki! This is a project clone of Evernote called 
 
 # Feature List
 [Features](https://github.com/Dominisam98/authenticate-me/wiki/MVP-Feature-List)
+
+# Components
+[React components](https://github.com/Dominisam98/authenticate-me/wiki/React-Component-List)
