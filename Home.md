@@ -7,3 +7,4 @@ Welcome to the authenticate-me wiki! This is a project clone of Evernote called 
 [SweetNote](https://authenticate-me-appacad.herokuapp.com/)
 
 # Database Schema
+[Database](https://github.com/Dominisam98/authenticate-me/wiki/Database-Schema)
