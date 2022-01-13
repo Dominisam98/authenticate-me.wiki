@@ -10,3 +10,4 @@ Welcome to the authenticate-me wiki! This is a project clone of Evernote called 
 [Database](https://github.com/Dominisam98/authenticate-me/wiki/Database-Schema)
 
 # Feature List
+[Features](https://github.com/Dominisam98/authenticate-me/wiki/MVP-Feature-List)
