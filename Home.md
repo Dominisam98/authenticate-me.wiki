@@ -20,3 +20,6 @@ Welcome to the authenticate-me wiki! This is a project clone of Evernote called 
 
 # Api Routes
 [Routes](https://github.com/Dominisam98/authenticate-me/wiki/Api-Routes)
+
+# ToDo
+[Goals](https://github.com/Dominisam98/authenticate-me/wiki/ToDo)
