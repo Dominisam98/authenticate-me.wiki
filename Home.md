@@ -17,3 +17,6 @@ Welcome to the authenticate-me wiki! This is a project clone of Evernote called 
 
 # Installation Instructions
 [Instructions](https://github.com/Dominisam98/authenticate-me/wiki/How-to-run-website)
+
+# Api Routes
+[Routes](https://github.com/Dominisam98/authenticate-me/wiki/Api-Routes)
