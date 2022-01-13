@@ -14,3 +14,6 @@ Welcome to the authenticate-me wiki! This is a project clone of Evernote called 
 
 # Components
 [React components](https://github.com/Dominisam98/authenticate-me/wiki/React-Component-List)
+
+# Installation Instructions
+[Instructions](https://github.com/Dominisam98/authenticate-me/wiki/How-to-run-website)
